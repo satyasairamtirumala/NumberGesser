@@ -4,7 +4,8 @@ public class Random1{
         Scanner sc=new Scanner(System.in);
         Random obj=new Random();
         int num=obj.nextInt(100);
-        while(true){
+        int count=0;
+        while(count<5){
             System.out.println("Enter the number");
             int n=sc.nextInt();
             if(n==num){
